@@ -102,8 +102,14 @@ body {
 }
 
 /* Style for popular dishes section */
+.popular-dishes h2 {
+  font-size: 70px;
+  text-align:center;
+}
+
 .popular-dishes h3 {
-  font-size: 60px;
+  font-size: 70px;
+  text-align: left;
 }
 
 .popular-dishes p {
@@ -138,32 +144,76 @@ body {
 
 
 /* Style for the footer */
-footer {
+.contact-us {
   background-color: #333333;
   color: white;
   text-align: center;
   padding: 10px;
+  display:flex;
+  flex-direction: row;
+  gap:30px;
+  justify-content: space-between;
+  text-align: center;
 }
 
 
-/* .business-hours {
+.business-hours {
   margin-bottom: 20px;
-  text-align: left;
-  background-color: black;
-  width: 360px;
+  text-align: center;
+  width: 400px;
   display:flex;
-  flex-direction: row;
-
+  flex-direction: column;
 } 
 
-.follow-us {
+.business-hours h3{
+  font-size: 45px;
+
+}
+.business-hours pre{
+  line-height: 1.6;
+  font-size:30px;
+}
+
+.social-info {
   margin-top: 20px;
   text-align: right;
-  background-color: black;
   width: 360px;
   display:flex;
-  flex-direction: row;
-} */
+  flex-direction: column;
+  text-align:center;
+  align-items:center;
+  gap:20px;
+} 
+
+.social-info h3{
+  font-size: 45px;
+  font-weight: bold;
+}
+
+.social-info p{
+  font-size: 38px;
+}
+
+.social-icons{
+  font-size: 25px;
+  color: white;
+  display:flex;
+  flex-direction: column;
+  align-items:center;
+  gap:15px;
+}
+
+.social-icons a{
+  font-size: 30px;          
+  color: white;            
+  text-decoration: none;     
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+.social-icons a:hover {
+  opacity: 0.7;
+}
 
 /*styling for gallery page */
 .container{
@@ -249,7 +299,7 @@ footer {
   z-index:10;
   pointer-events: auto;
   transition: background-color 0.2s ease;
-  font-size: 20px;
+  font-size: 15px;
 }
 
 .prev-arrow{
