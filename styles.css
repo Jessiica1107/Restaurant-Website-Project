@@ -1,3 +1,8 @@
+body {
+  background-color: white;
+}
+
+
 .banner-container {
   position: relative;
   text-align: left;
@@ -7,12 +12,12 @@
   overflow: hidden;
 }
 
-.banner-image{
-object-position: 100% 100%;
-object-fit: cover;
-width: 100%;
-height: 100%;
-display:block;
+.banner-image {
+  object-position: 100% 100%;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  display: block;
 }
 
 .banner-text {
@@ -25,16 +30,16 @@ display:block;
   color: black;
 }
 
-.banner-text h1{
-  font-size:100px;
+.banner-text h1 {
+  font-size: 100px;
 }
 
-.banner-text h2{
-  font-size:70px;
+.banner-text h2 {
+  font-size: 70px;
 }
 
 /* Style for the navbar */
-.navbar ul{
+.navbar ul {
   position: sticky;
   top: 0;
   list-style-type: none;
@@ -51,7 +56,7 @@ display:block;
   margin-left: 150px;
   margin-right: 150px;
   text-decoration: none;
-  font-size:40px;
+  font-size: 40px;
 
 }
 
@@ -60,35 +65,77 @@ display:block;
 }
 
 /* Style for about us */
-.about-us-container{
-  margin-top:100px;
-  display:flex;
-  flex-direction: column;
-
+.about-us-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 500px;
+  width:80%;
+  margin: 250px auto;
+  align-items: center;
+  padding: 60px 20px;
 }
 
-.about-us-container h2{
-  margin-top:90px;
+.about-us-container h2 {
   font-size: 60px;
-  margin-bottom:25px;
-
+  margin-bottom: 20px;
 }
 
-.about-us-container p{
-  font-size:35px;
-  margin-right:880px;
-  margin-top: 30px;
+.about-us-container p {
+  font-size: 35px;
+  line-height: 1.6;
 }
 
-.about-us-img{
-  width: 800px;
-  height:800px;
+.about-us-img {
+  width: 45%;
+  max-width: 800px;
+  aspect-ratio: 1/1;
   display: block;
-margin-left:auto;
-position: relative;
-bottom:260px;
-margin-right:15px;
+  border-radius: 10%;
+  object-fit: cover;
+  flex: 1;
+  border: 5px solid black;
 }
+
+.about-us-text {
+  max-width: 45%;
+}
+
+/* Style for popular dishes section */
+.popular-dishes h3 {
+  font-size: 60px;
+}
+
+.popular-dishes p {
+  font-size: 35px;
+  line-height: 1.6p;
+}
+
+.dish-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 60px;
+  
+}
+
+.dish-row img {
+  width: 45%;
+  max-width:800px;
+  border-radius: 60px;
+  border: 5px solid black;
+}
+
+.dish-description {
+  width: 45%;
+}
+
+.dish-row:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+
 
 /* Style for the footer */
 footer {
@@ -117,3 +164,102 @@ footer {
   display:flex;
   flex-direction: row;
 } */
+
+/*styling for gallery page */
+.container{
+  padding: 6rem;
+  margin-top: 150px;  
+}
+
+.gallery-slider{
+  position: relative;
+  max-width:75rem;
+  width:90%;
+  margin: 0 auto;
+  
+}
+
+.gallery-slider h3{
+  font-size: 60px;
+  text-align: left;
+}
+
+.gallery-img{
+  display:flex;
+  aspect-ratio: 16/9;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  box-shadow: 0 1.5rem 3rem -0.75rem hsla(0, 0%, 0%, 0.25);
+  border-radius: 0.5rem;
+  width:100%;
+  border: 5px solid black;
+}
+
+.gallery-img img {
+  flex: 1 0 100%;       
+  scroll-snap-align: start;
+  object-fit: cover;
+}
+
+.slider img{
+  flex: 1 0 100%;
+  scroll-snap-align: start;
+  object-fit: cover;
+}
+
+.slider-nav{
+  display:flex;
+  column-gap: 1rem;
+  position: absolute;
+  bottom: 1.25rem;
+  left:50%;
+  transform: translate(-50%);
+  z-index:1;
+}
+
+.slider-nav a {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background-color: white;
+  opacity: 0.75;
+  transition: opacity ease 250ms;
+}
+
+.slider-nav a:hover{
+  opacity:1;
+}
+
+.slider-arrow{
+  border:none;
+  cursor:pointer;
+  outline:1px solid black;
+  font-family: inherit;
+  width: 5.0rem;
+  height: 4.5em;;
+  border-radius: 50px;
+  justify-content: center;
+  position: absolute;
+  top:50%;
+  transform: translateY(-50%);
+  padding: 1rem;
+  display:flex;
+  align-items: center;
+  z-index:10;
+  pointer-events: auto;
+  transition: background-color 0.2s ease;
+  font-size: 20px;
+}
+
+.prev-arrow{
+  left: -120px;
+}
+
+.next-arrow{
+  right:-125px;
+}
+
+.slider-arrow:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
