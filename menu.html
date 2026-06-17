@@ -12,21 +12,374 @@
 
 <body>
     <header>
-        <div class="navbar">
-            <ul>
-                <li><a href="index.html">HOME</a></li>
-                <li><a href="menu.html">MENU</a></li>
-                <li><a href="#gallery">GALLERY</a></li>
-                <li><a href="#about"> ABOUT</a></li>
-                <li><a href="#contact">CONTACT US</a></li>
-            </ul>
-        </div>
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="index.html#about"> ABOUT</a></li>
+            <li><a href="menu.html">MENU</a></li>
+            <li><a href="index.html#gallery">GALLERY</a></li>
+            <li><a href="contactUs.html">CONTACT US</a></li>
+        </ul>
+    </nav>
         <h1> Menu</h1>
     </header>
 
     <!-------------------------------------MAIN ------------------------------------>
     <main>
+        <section class="menu-section">
+            <div class="menu-row">
+                <h3>Appetizers</h3>
+                <div class="menu-grid">
 
+                    <div class="menu-card">
+                        <img src="./images/appetizer1.jpg" alt="Calamares Fritos">
+                        <div class="menu-card-info">
+                            <h3>Calamares Fritos</h3>
+                            <p class="menu-description">Crispy fried calamari served fresh.</p>
+                            <p class="menu-price">$20.00</p>
+                            <button class="add-to-cart-btn" data-name="Calamares Fritos" data-price="20.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/appetizer2.jpg" alt="Empanadas de Verde">
+                        <div class="menu-card-info">
+                            <h3>Empanadas de Verde</h3>
+                            <p class="menu-description">Green plantain empanadas stuffed with cheese or meat.</p>
+                            <p class="menu-price">$14.00</p>
+                            <button class="add-to-cart-btn" data-name="Empanadas de Verde" data-price="14.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/appetizer3.jpg" alt="Bolón Mixto & Bistec con Huevo Frito">
+                        <div class="menu-card-info">
+                            <h3>Bolón Mixto & Bistec</h3>
+                            <p class="menu-description">Plantain dumpling served with steak and a fried egg.</p>
+                            <p class="menu-price">$22.00</p>
+                            <button class="add-to-cart-btn" data-name="Bolón Mixto & Bistec" data-price="22.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/appetizer4.jpg" alt="Patacones Sabor Latino">
+                        <div class="menu-card-info">
+                            <h3>Patacones Sabor Latino</h3>
+                            <p class="menu-description">Crispy double-fried green plantain slices.</p>
+                            <p class="menu-price">$20.00</p>
+                            <button class="add-to-cart-btn" data-name="Patacones Sabor Latino" data-price="20.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="menu-row">
+                <h3>Soups</h3>
+                <div class="menu-grid">
+
+                    <div class="menu-card">
+                        <img src="./images/soup1.jpg" alt="caldo de gallina">
+                        <div class="menu-card-info">
+                            <h3>Caldo de Gallina</h3>
+                            <p class="menu-description">Traditional, comforting hen soup with vegetables.</p>
+                            <p class="menu-price">$15.00</p>
+                            <button class="add-to-cart-btn" data-name="Caldo de Gallina" data-price="15.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/soup2.jpg" alt="encebollado de pescado">
+                        <div class="menu-card-info">
+                            <h3>Encebollado de Pescado</h3>
+                            <p class="menu-description">Classic Ecuadorian fish soup with yuca and pickled onions.</p>
+                            <p class="menu-price">$20.00</p>
+                            <button class="add-to-cart-btn" data-name="Encebollado de Pescado" data-price="20.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/soup3.jpg" alt="sopa de mariscos">
+                        <div class="menu-card-info">
+                            <h3>Sopa de Mariscos</h3>
+                            <p class="menu-description">Rich, savory mixed seafood soup packed with flavor.</p>
+                            <p class="menu-price">$28.00</p>
+                            <button class="add-to-cart-btn" data-name="Sopa de Mariscos" data-price="28.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/soup4.jpg" alt="Tentación del Manglar">
+                        <div class="menu-card-info">
+                            <h3>Tentación del Manglar</h3>
+                            <p class="menu-description">A rich coastal soup blend from the mangroves.</p>
+                            <p class="menu-price">$35.00</p>
+                            <button class="add-to-cart-btn" data-name="Tentación del Manglar" data-price="35.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/soup5.jpg" alt="encebollado mixto">
+                        <div class="menu-card-info">
+                            <h3>Encebollado Mixto</h3>
+                            <p class="menu-description">Traditional fish soup loaded with mixed seafood toppings.</p>
+                            <p class="menu-price">$24.00</p>
+                            <button class="add-to-cart-btn" data-name="Encebollado Mixto" data-price="24.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="menu-row">
+                <h3>Ecuadorian</h3>
+                <div class="menu-grid">
+
+                    <div class="menu-card">
+                        <img src="./images/ecuadorian1.jpg" alt="seco de chivo">
+                        <div class="menu-card-info">
+                            <h3>Seco de Chivo</h3>
+                            <p class="menu-description">Tender, slow-braised goat stew served with yellow rice.</p>
+                            <p class="menu-price">$21.00</p>
+                            <button class="add-to-cart-btn" data-name="Seco de Chivo" data-price="21.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/ecuadorian2.JPG" alt="guatita">
+                        <div class="menu-card-info">
+                            <h3>Guatita</h3>
+                            <p class="menu-description">Traditional beef tripe stew cooked in a rich peanut sauce.</p>
+                            <p class="menu-price">$20.00</p>
+                            <button class="add-to-cart-btn" data-name="Guatita" data-price="20.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/ecuadorian3.jpg" alt="bandera">
+                        <div class="menu-card-info">
+                            <h3>Bandera</h3>
+                            <p class="menu-description">A sample platter featuring a combination of classic stews.</p>
+                            <p class="menu-price">$24.00</p>
+                            <button class="add-to-cart-btn" data-name="Bandera" data-price="24.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/ecuadorian4.jpg" alt="churrasco">
+                        <div class="menu-card-info">
+                            <h3>Churrasco</h3>
+                            <p class="menu-description">Grilled steak served with rice, french fries, and fried egg.</p>
+                            <p class="menu-price">$24.00</p>
+                            <button class="add-to-cart-btn" data-name="Churrasco" data-price="24.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/ecuadorian5.jpg" alt="Chaulafán">
+                        <div class="menu-card-info">
+                            <h3>Chaulafán</h3>
+                            <p class="menu-description">Ecuadorian style mixed fried rice packed with meats.</p>
+                            <p class="menu-price">$22.00</p>
+                            <button class="add-to-cart-btn" data-name="Chaulafán" data-price="22.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="menu-row">
+                <h3>Meats</h3>
+                <div class="menu-grid">
+
+                    <div class="menu-card">
+                        <img src="./images/meat1.jpg" alt="pollo a la parrilla">
+                        <div class="menu-card-info">
+                            <h3>Pollo a la Parrilla</h3>
+                            <p class="menu-description">Perfectly seasoned juicy grilled chicken breast.</p>
+                            <p class="menu-price">$20.00</p>
+                            <button class="add-to-cart-btn" data-name="Pollo a la Parrilla" data-price="20.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/meat2.jpg" alt="carne asada y arroz con menestra">
+                        <div class="menu-card-info">
+                            <h3>Carne Asada con Menestra</h3>
+                            <p class="menu-description">Grilled beef served with savory bean stew and rice.</p>
+                            <p class="menu-price">$21.00</p>
+                            <button class="add-to-cart-btn" data-name="Carne Asada con Menestra" data-price="21.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/meat3.jpg" alt="costillas de res al horno">
+                        <div class="menu-card-info">
+                            <h3>Costillas de Res al Horno</h3>
+                            <p class="menu-description">Oven-baked tender beef ribs seasoned with house spices.</p>
+                            <p class="menu-price">$35.00</p>
+                            <button class="add-to-cart-btn" data-name="Costillas de Res al Horno" data-price="35.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/meat4.jpg" alt="costillas de res mar y tierra">
+                        <div class="menu-card-info">
+                            <h3>Costillas Mar y Tierra</h3>
+                            <p class="menu-description">Surf & Turf beef ribs accompanied by succulent shrimp.</p>
+                            <p class="menu-price">$40.00</p>
+                            <button class="add-to-cart-btn" data-name="Costillas Mar y Tierra" data-price="40.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/meat5.jpg" alt="parrillada latina">
+                        <div class="menu-card-info">
+                            <h3>Parrillada Latina</h3>
+                            <p class="menu-description">A massive mixed platter of premium grilled meats.</p>
+                            <p class="menu-price">$42.00</p>
+                            <button class="add-to-cart-btn" data-name="Parrillada Latina" data-price="42.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="menu-row">
+                <h3>Seafood</h3>
+                <div class="menu-grid">
+
+                    <div class="menu-card">
+                        <img src="./images/seafood1.jpg" alt="camarones al ajillo">
+                        <div class="menu-card-info">
+                            <h3>Camarones al Ajillo</h3>
+                            <p class="menu-description">Plump shrimp sautéed in a rich garlic butter sauce.</p>
+                            <p class="menu-price">$25.00</p>
+                            <button class="add-to-cart-btn" data-name="Camarones al Ajillo" data-price="25.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/seafood2.jpg" alt="filete de pescado frito">
+                        <div class="menu-card-info">
+                            <h3>Filete de Pescado Frito</h3>
+                            <p class="menu-description">Crispy seasoned fried fish fillet served with sides.</p>
+                            <p class="menu-price">$22.00</p>
+                            <button class="add-to-cart-btn" data-name="Filete de Pescado Frito" data-price="22.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/seafood3.jpg" alt="arroz con mariscos">
+                        <div class="menu-card-info">
+                            <h3>Arroz con Mariscos</h3>
+                            <p class="menu-description">Savory mixed seafood rice loaded with shrimp and calamari.</p>
+                            <p class="menu-price">$30.00</p>
+                            <button class="add-to-cart-btn" data-name="Arroz con Mariscos" data-price="30.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/seafood4.jpg" alt="Ceviche de Camarón">
+                        <div class="menu-card-info">
+                            <h3>Ceviche de Camarón</h3>
+                            <p class="menu-description">Chilled shrimp marinated in fresh citrus juice and onions.</p>
+                            <p class="menu-price">$22.00</p>
+                            <button class="add-to-cart-btn" data-name="Ceviche de Camarón" data-price="22.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/seafood5.jpg" alt="ceviche de pescado">
+                        <div class="menu-card-info">
+                            <h3>Ceviche de Pescado</h3>
+                            <p class="menu-description">Fresh fish cured cleanly in citrus blend juices.</p>
+                            <p class="menu-price">$20.00</p>
+                            <button class="add-to-cart-btn" data-name="Ceviche de Pescado" data-price="20.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/seafood6.jpg" alt="crucero de mariscos">
+                        <div class="menu-card-info">
+                            <h3>Crucero de Mariscos</h3>
+                            <p class="menu-description">The ultimate seafood feast boat for structural sharing.</p>
+                            <p class="menu-price">$80.00</p>
+                            <button class="add-to-cart-btn" data-name="Crucero de Mariscos" data-price="80.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/seafood7.jpg" alt="golden salmon">
+                        <div class="menu-card-info">
+                            <h3>Golden Salmon</h3>
+                            <p class="menu-description">Perfectly seared salmon fillet cooked till golden crisp.</p>
+                            <p class="menu-price">$23.00</p>
+                            <button class="add-to-cart-btn" data-name="Golden Salmon" data-price="23.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="menu-row">
+                <h3>Picadas</h3>
+                <div class="menu-grid">
+
+                    <div class="menu-card">
+                        <img src="./images/picadas1.jpg" alt="picada sabor latino tierra">
+                        <div class="menu-card-info">
+                            <h3>Picada Sabor Latino Tierra</h3>
+                            <p class="menu-description">Sharable traditional platter loaded with savory meats.</p>
+                            <p class="menu-price">$50.00</p>
+                            <button class="add-to-cart-btn" data-name="Picada Sabor Latino Tierra" data-price="50.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/picadas2.jpg" alt="picada sabor latino mar">
+                        <div class="menu-card-info">
+                            <h3>Picada Sabor Latino Mar</h3>
+                            <p class="menu-description">Crispy mixed seafood sharing platter.</p>
+                            <p class="menu-price">$55.00</p>
+                            <button class="add-to-cart-btn" data-name="Picada Sabor Latino Mar" data-price="55.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/picadas3.jpg" alt="salchipapas">
+                        <div class="menu-card-info">
+                            <h3>Salchipapas</h3>
+                            <p class="menu-description">Crispy french fries topped cleanly with sliced sausage links.</p>
+                            <p class="menu-price">$13.00</p>
+                            <button class="add-to-cart-btn" data-name="Salchipapas" data-price="13.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="./images/picadas4.jpg" alt="chicken wings">
+                        <div class="menu-card-info">
+                            <h3>Chicken Wings</h3>
+                            <p class="menu-description">Crispy tossed wings served with choice dipping sauce.</p>
+                            <p class="menu-price">$14.00</p>
+                            <button class="add-to-cart-btn" data-name="Chicken Wings" data-price="14.00">Add Item to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="cart-container">
+            <h2>Your Order</h2>
+            <ul id="cart-items-list"></ul>
+            <div class="cart-summary">
+                <div class="total-price-box">
+                    <span>Total:</span>
+                    <span id="cart-total-price">$0.00</span>
+                </div>
+                <button id="clear-cart-btn">Clear Cart</button>
+            </div>
+        </div>
 
     </main>
 
@@ -55,4 +408,6 @@
             </div>
         </div>
     </footer>
+     <script src="script.js"></script>
 </body>
+</html>
