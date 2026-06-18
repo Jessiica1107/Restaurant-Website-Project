@@ -2,29 +2,34 @@
 <html lang="en">
 
 <head>
+    <script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script>
+
     <link rel="stylesheet" href="styles.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Restaurant Website Project</title>
 </head>
-
 <!-------------------------------------BODY ------------------------------------>
 
 <body>
 
     <nav class="navbar">
+        <a href="index.html" class="nav-logo-link">
+        <img src="./images/sabor-latino-img.avif" alt="sabor latino icon" class="nav-icon">
+        </a>
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="hamburger">&#9776;</label>
         <ul>
             <li><a href="index.html">HOME</a></li>
             <li><a href="#about"> ABOUT</a></li>
             <li><a href="menu.html">MENU</a></li>
-            <li><a href="#gallery">GALLERY</a></li>
             <li><a href="contactUs.html">CONTACT US</a></li>
         </ul>
     </nav>
 
     <div class="banner-container">
         <div class="banner-content">
-                        <h1>Sabor Latino</h1>
+            <h1>Sabor Latino</h1>
             <h2> The Best Ecuadorian Food</h2>
             <p>From the Heart of Ecuador to Your Table</p>
         </div>
@@ -33,79 +38,63 @@
 
     <!-------------------------------------MAIN ------------------------------------>
     <main>
-        <section>
-        <div class="about-us-container" id="about">
-            <div class="about-us-text">
-                <h2> About Us</h2>
-                <p>Write a short story about the restaurant (e.g., history, special dishes, or mission).
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
-                    et
-                    dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-                    aliquip ex
-                    ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore
-                    eu fugiat
-                    nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt
-                    mollit
-                    anim id est laborum.</p>
+        <section class="block">
+            <div class="about-us-container" id="about">
+                <div class="about-us-text">
+                    <h2> About Us</h2>
+                    <p>At Sabor Latino, our mission is to bring the true flavors and warm spirit of Ecuador straight to
+                        the Elmhurst community. We believe that a great meal has the power to bring people together,
+                        remind us of home, and make us feel like family. </p>
+
+                    <p>Beyond the food, we strive to build a vibrant gathering place for our entire neighborhood. We
+                        want Sabor Latino to be a comforting sanctuary where homesick friends can find a taste of their
+                        childhood, where families can celebrate their happiest milestones, and where newcomers can
+                        experience their very first taste of South American hospitality.</p>
+
+                    <p> Whether you are joining us for a quick lunch, a weekend dinner, or a night of live music, we
+                        promise to welcome you with open arms, treat you with genuine kindness, and serve you a
+                        wonderful meal that feeds both your body and your soul.</p>
+                </div>
+                <img src="./images/insideRestaurant3.avif" alt="Restaurant Image" class="about-us-img">
             </div>
-            <img src="./images/insideRestaurant3.avif" alt="Restaurant Image" class="about-us-img">
-        </div>
         </section>
 
+        <section>
         <div class="popular-dishes">
             <h2>Our Most Popular Dishes:</h2>
 
-            <div class="dish-row">
+            <div class="dish-row block">
                 <img src="./images/encebolladoDePescado.png.avif" alt="Dish Image" class="pop-dishes-img">
                 <div class="dish-description">
                     <h3> Encebollado de pescado</h3>
-                    <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-                        labore
-                        et
-                        dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-                        aliquip
-                        ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
-                        dolore eu
-                        fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
-                        deserunt mollit anim id est laborum.</p>
+                    <p>A traditional, comforting fish soup made with pieces of tuna and soft yuca. It is simmered
+                        in a savory broth spiced with herbs and topped with a layer of pickled red onions.</p>
                 </div>
             </div>
 
-            <div class="dish-row">
+            <div class="dish-row block">
                 <img src="./images/shrimpCeviche.avif" alt="Dish Image" class="pop-dishes-img">
 
                 <div class="dish-description">
                     <h3> Shrimp ceviche</h3>
-                    <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-                        labore
-                        et
-                        dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-                        aliquip
-                        ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
-                        dolore eu
-                        fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
-                        deserunt mollit anim id est laborum.</p>
+                    <p> A refreshing, cold seafood dish featuring shrimp marinated in a bright citrus
+                        blend of lime and orange juice. Mixed with diced tomatoes, onions, and fresh cilantro, it is a
+                        perfect balance of tangy and savory flavors.</p>
                 </div>
             </div>
 
-            <div class="dish-row">
+            <div class="dish-row block">
                 <img src="./images/Chaulafan.png.avif" alt="Dish Image" class="pop-dishes-img">
 
                 <div class="dish-description">
                     <h3> Chaulafan</h3>
-                    <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-                        labore
-                        et
-                        dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-                        aliquip
-                        ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
-                        dolore eu
-                        fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
-                        deserunt mollit anim id est laborum.</p>
+                    <p> A hearty and flavorful Latin-style fried rice loaded with a mix of chicken, pork, and shrimp.
+                        Tossed together with scrambled eggs, sweet peas, and carrots, this popular dish is seasoned with savory soy sauce.</p>
                 </div>
             </div>
+        </section>
 
-            <section class="container">
+            <section class="container block">
                 <div class="gallery-slider" id="gallery">
                     <h3>Gallery:</h3>
                     <button id="prev-btn" class="slider-arrow prev-arrow">&#10094;</button>
@@ -156,12 +145,16 @@
             <h3>Follow Us:</h3>
             <p>Connect with us on social media!</p>
             <div class="social-icons">
-            <a href="https://www.facebook.com/saborlatinoec" target="_blank">Facebook</a>
-            <a href="https://www.instagram.com/saborlatinoec/" target="_blank ">Instagram</a>
-            <a href="https://www.yelp.com/biz/sabor-latino-quito" target="_blank">Yelp</a>
-        </div>
+                <a href="https://www.facebook.com/SaborLatinoQueens" target="_blank">
+                    Facebook</a>
+
+                <a href="https://www.instagram.com/saborlatinony/" target="_blank">
+                    Instagram</a>
+                <a href="https://www.tiktok.com/@SaborLatinoQueens" target="_blank">
+                    TikTok</a>
+            </div>
         </div>
     </footer>
     <script src="script.js"></script>
 </body>
-</html>
+</html> 

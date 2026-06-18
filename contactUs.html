@@ -12,38 +12,73 @@
 
 <body>
     <header>
-           <nav class="navbar">
+    <nav class="navbar">
+        <a href="index.html" class="nav-logo-link">
+        <img src="./images/sabor-latino-img.avif" alt="sabor latino icon" class="nav-icon">
+        </a>
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="hamburger">&#9776;</label>
         <ul>
             <li><a href="index.html">HOME</a></li>
             <li><a href="#about"> ABOUT</a></li>
             <li><a href="menu.html">MENU</a></li>
-            <li><a href="#gallery">GALLERY</a></li>
             <li><a href="contactUs.html">CONTACT US</a></li>
         </ul>
     </nav>
-        <h1> Contact Us</h1>
     </header>
 
-    <div class="general-info">
+    <section class="location-section block">
         <h2>Location:</h2>
-        <prev>
-            Sabor Latino 
-            Elmhurst, NY 
-            Address
-            95-35 40th Rd 
-            Elmhurst, NY 11373 
-            Contacts
-            (718) 457-3966 
-            info@saborlatinony.com
-        </prev>
-        <h3>Contact Information:</h3>
-        <p>Address: 123 Main Street, Quito, Ecuador</p>
-        <p>Phone: (123) 456-7890</p>
-        <p>Email: info@saborlatinoec.com</p>
-    </div>
+        <div class="location-content">
+            <div class="location-info">
+                <p class="business-name">Sabor Latino</p>
+                <p class="city">Elmhurst, NY</p>
+                <ul>
+                    <li><span class="label">Address</span>
+                        <ul>
+                            <li>95-35 40th Rd</li>
+                            <li>Elmhurst, NY 11373</li>
+                        </ul>
+                    </li>
+                    <li><span class="label">Contacts</span>
+                        <ul>
+                            <li><a href="tel:7184573966">(718) 457-3966</a></li>
+                            <li><a href="mailto:info@saborlatinony.com">info@saborlatinony.com</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d956.6016154281239!2d-73.87015344235407!3d40.74881554331781!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25fb75de6502f%3A0xca418960e287aa74!2sSabor%20Latino!5e1!3m2!1sen!2sus!4v1781709664185!5m2!1sen!2sus"
+                    loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section block">
+        <h2>Contact Us:</h2>
+        <p class="contact-intro">Have a question, feedback, or want to make a reservation? Fill out the form below!</p>
+            <div class="contact-container">
+        <form class="contact-form">
+            <input type="text" name="name" placeholder="Name">
+            <input type="email" name="email" placeholder="Email">
+            <input type="tel" name="phone" placeholder="Phone">
+            <textarea name="message" placeholder="Message us..."></textarea>
+            <div class="send-row">
+                <button type="submit">Send</button>
+            </div>
+        </form>
+        
+        <div class="contact-img-box">
+        <img src="./images/insideRestaurant2.jpg" alt="inside sabor latino image" class="contact-img">
+        </div>
+            </div>
+    </section>
 
     <!-------------------------------------FOOTER ------------------------------------>
-    <footer class="contact-us">
+   <footer class="contact-us">
         <div class="business-hours">
             <h3>Business Hours:</h3>
             <pre>
@@ -61,12 +96,15 @@
             <h3>Follow Us:</h3>
             <p>Connect with us on social media!</p>
             <div class="social-icons">
-                <a href="https://www.facebook.com/saborlatinoec" target="_blank">Facebook</a>
-                <a href="https://www.instagram.com/saborlatinoec/" target="_blank ">Instagram</a>
-                <a href="https://www.yelp.com/biz/sabor-latino-quito" target="_blank">Yelp</a>
+                <a href="https://www.facebook.com/SaborLatinoQueens" target="_blank">
+                    Facebook</a>
+
+                <a href="https://www.instagram.com/saborlatinony/" target="_blank">
+                    Instagram</a>
+                <a href="https://www.tiktok.com/@SaborLatinoQueens" target="_blank">
+                    TikTok</a>
             </div>
         </div>
     </footer>
-</body>
-
+</body> 
 </html>
